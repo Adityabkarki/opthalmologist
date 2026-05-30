@@ -6,7 +6,14 @@ Educational web app for ophthalmologists to explain eye anatomy and disease to p
 
 **https://adityabkarki.github.io/opthalmologist/**
 
-Pushes to `main` auto-deploy via GitHub Actions. First time only: in the repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+### Enable the site (one time)
+
+1. Open [repo Settings → Pages](https://github.com/Adityabkarki/opthalmologist/settings/pages).
+2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
+3. **Branch:** `gh-pages` · **Folder:** `/ (root)` · **Save**.
+4. Wait for the [Actions](https://github.com/Adityabkarki/opthalmologist/actions) workflow to finish (green checkmark), then open the demo URL above.
+
+Pushes to `main` rebuild and update `gh-pages` automatically.
 
 ## Features
 
