@@ -2,6 +2,12 @@
 
 Educational web app for ophthalmologists to explain eye anatomy and disease to patients, especially when using Nepali terms like **parda** (curtain), **jholyo** (blur), or **diabetes le garda bhako**.
 
+## Live demo (GitHub Pages)
+
+**https://adityabkarki.github.io/opthalmologist/**
+
+Pushes to `main` auto-deploy via GitHub Actions. First time only: in the repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+
 ## Features
 
 - **Medical 3D eye (GLB)** — [HuBMAP / Visible Human](https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html) female right eye (`VH_F_Eye_R.glb`, CC BY 4.0): cornea, iris, lens, retina, choroid, optic disc, vitreous, and more.

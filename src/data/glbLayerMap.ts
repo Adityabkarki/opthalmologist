@@ -26,7 +26,7 @@ export const GLB_LAYER_PATTERNS: Record<EyeLayerId, RegExp[]> = {
 /** Shown until cornea is peeled */
 export const GLB_OUTER_PATTERNS = [/sclera/i, /conjunctiva/i, /eyelid/i]
 
-export const EYE_GLB_PATH = '/models/VH_F_Eye_R.glb'
+export const EYE_GLB_PATH = `${import.meta.env.BASE_URL}models/VH_F_Eye_R.glb`
 
 export function matchLayerFromMeshName(name: string): EyeLayerId | 'outer' | 'extra' {
   const n = name.toLowerCase()
